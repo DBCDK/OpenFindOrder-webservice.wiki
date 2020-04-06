@@ -31,14 +31,13 @@ The web service provides operations which can search either, in all of these or 
 
 ## Web Service
 
-https://openfindorder.addi.dk/
+[https://openfindorder.addi.dk/](https://openfindorder.addi.dk/)
 
 ## Access and authorisation
 
 Test-access allows for the possibility to test the web service against a copy of “the real" ordering infrastructure. For further information, please contact DBC.
 
 Access to the user service requires authentication using the Netpunkt gateway:
-
 <code><pre>
 &lt;ofo:authentication&gt;
 &nbsp;&nbsp;  &lt;ofo:groupIdAut&gt;[library number]&lt;/ofo:groupIdAut&gt;
@@ -59,4 +58,4 @@ Use of the web service requires subscription of a DanBib license (Netpunkt acces
 
 For the operations answer, shipped and update order, the service also checks that the Netpunkt library which is logging in has access to updating the orders, as either requester-ID or responder-ID
 
-The web service is published under the GPLv3 License.
+The web service is published under the [GPLv3](http://gplv3.fsf.org/) License.
