@@ -3,9 +3,9 @@
 
 The OpenFindOrder service is a web-based service that retrieves order objects (orders) from DBC’s order database. In the order database, orders are sorted into 3 groups:
 
-*     End-user orders to the library
-*     Inter-library orders from the library to other libraries
-*     Inter Inter-library orders to the library from other libraries
+* End-user orders to the library
+* Inter-library orders from the library to other libraries
+* Inter Inter-library orders to the library from other libraries
 
 The web service provides operations which can search either, in all of these or with different restrictions, for example, open or closed orders, orders to the entire library’s library system, or to the individual departments, etc.
 
@@ -39,11 +39,13 @@ Test-access allows for the possibility to test the web service against a copy of
 
 Access to the user service requires authentication using the Netpunkt gateway:
 
-`         <ofo:authentication>`
-            `<ofo:groupIdAut>[library number]</ofo:groupIdAut>`
-            `<ofo:passwordAut>[netpunkt password]</ofo:passwordAut>`
-            `<ofo:userIdAut>netpunkt</ofo:userIdAut>`
-         `</ofo:authentication>`
+<code><pre>
+&lt;ofo:authentication&gt;
+&nbsp;&nbsp;  &lt;ofo:groupIdAut&gt;[library number]&lt;/ofo:groupIdAut&gt;
+&nbsp;&nbsp;  &lt;ofo:passwordAut&gt;[netpunkt password]&lt;/ofo:passwordAut&gt;
+&nbsp;&nbsp;  &lt;ofo:userIdAut&gt;netpunkt&lt;/ofo:userIdAut&gt;
+&lt;/ofo:authentication&gt;
+</pre></code>
 
 In addition, the Open Find Order Web Service checks that the library which is logging in to use the service is authorised to receive the orders searched for. This means specifically that the library which is logging in must be specified as either requester or responder, in the requests for the service.
 
